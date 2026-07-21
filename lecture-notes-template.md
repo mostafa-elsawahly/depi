@@ -2,11 +2,11 @@
 
 | Field | Value |
 |---|---|
-| Session Date | *(e.g., 2026-07-19)* |
-| Group Code | ALX5-DAT3-S1 |
-| Session Code | Python - S001 |
+| Session Date | *(2026)* |
+| Group Code | ALX5-DAT3-S2 |
+| Session Code | Python - S002 |
 | Session Title | |
-| Note-taker | *(GitHub handle)* |
+| Note-taker | *(MOSTAFA )* |
 
 ## Main Topics Discussed
 
